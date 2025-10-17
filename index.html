@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KTFC | Kuthus Tender Fried Chicken</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="icon" type="image/png" href="images/ktfc.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="Friedrice.html">Friedrice</a>
+      <a href="Noodles.html">Noodles</a>
+      <a href="Chilli Chicken.html">Chilli Chicken</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+      <img src="image/1ktfc.png" alt="KTFC Logo" />
+      <h1>Kuthus</h1>
+      <h1>Tender Fried Chicken</h1>
+      <p>Hot. Crispy. Delicious. Every Bite Counts.</p>
+    </header>
+
+    <!-- Main Content -->
+    <!-- Main Content -->
+    <main class="container">
+      <div class="image-grid">
+        <div class="grid-item">
+          <img src="image/image1.png" alt="Friedrice" />
+          <p>Friedrice</p>
+        </div>
+        <div class="grid-item">
+          <img src="image/image2.png" alt="Noodles" />
+          <p>Noodles</p>
+        </div>
+        <div class="grid-item">
+          <img src="image/image3.png" alt="Chilli Chicken" />
+          <p>Chilli Chicken</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Tender Fried Chicken | All Rights Reserved</p>
+      <p>Made with ❤️ by John GnanaPrakasam</p>
+    </footer>
+    <script>
+      const toggle = document.getElementById("menu-toggle");
+      const navLinks = document.getElementById("nav-links");
+
+      toggle.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

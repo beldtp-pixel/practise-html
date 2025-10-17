@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+  <item>
+    <name>Fried Rice</name>
+    <price>120</price>
+  </item>
+  <item>
+    <name>Noodles</name>
+    <price>110</price>
+  </item>
+  <item>
+    <name>Chilli Chicken</name>
+    <price>150</price>
+  </item>
+</menu>
